@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>강성티타늄 | 문의하기</title>
+  <meta name="description" content="강성티타늄 문의하기. 티타늄 제품 및 서비스에 관한 문의는 이곳에서 해주세요.">
+  <meta name="robots" content="index, follow">
+  <meta name="keywords" content="강성티타늄, 티타늄, 문의하기, 연락처, 견적요청">
+  <meta property="og:title" content="강성티타늄 | 문의하기">
+  <meta property="og:description" content="강성티타늄 문의하기. 티타늄 제품 및 서비스에 관한 문의는 이곳에서 해주세요.">
+  <meta property="og:image" content="https://yourdomain.com/assets/og-contact.jpg">
+  <meta property="og:url" content="https://yourdomain.com/contact.html">
+
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXX');
+  </script>
+
+  <!-- Google Fonts - Noto Sans KR -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+  
+  <!-- 카카오맵 API -->
+  <script type="text/javascript" src="//dapi.kakao.com/v2/maps/sdk.js?appkey=발급받은_앱키_입력&libraries=services"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo"><a href="index.html">강성티타늄</a></h1>
+      <nav class="site-nav">
+        <ul>
+          <li><a href="index.html">홈</a></li>
+          <li><a href="about.html">회사소개</a></li>
+          <li><a href="services.html">사업영역</a></li>
+          <li><a href="titanium-features.html">티타늄특징</a></li>
+          <li><a href="products.html">연구개발</a></li>
+          <li class="active"><a href="contact.html">문의하기</a></li>
+        </ul>
+      </nav>
+      <button class="mobile-menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="site-content">
+    <section class="page-header">
+      <div class="company-building-bg">
+        <img src="https://images.pexels.com/photos/263564/pexels-photo-263564.jpeg" alt="강성티타늄 문의하기">
+      </div>
+      <div class="container">
+        <h2>문의하기</h2>
+        <p>티타늄 제품 및 서비스에 관한 문의는 이곳에서 해주세요</p>
+      </div>
+    </section>
+
+    <!-- 찾아오시는 길 및 연락처 섹션 -->
+    <section class="section location-contact-section" style="padding: 70px 0;">
+      <div class="container">
+        <div class="section-heading">
+          <h3>찾아오시는 길</h3>
+          <div class="heading-line"></div>
+        </div>
+        
+        <div class="location-contact-wrapper" style="display: flex; flex-wrap: wrap; margin-top: 40px; gap: 30px;">
+          <!-- 지도 영역 -->
+          <div class="map-container" style="flex: 1; min-width: 300px;">
+            <!-- 카카오맵 API 적용 -->
+            <div id="map" style="width: 100%; height: 400px; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
+              <!-- 실제 구현 시 아래 이미지는 제거하고 API 코드로 대체 -->
+              <img src="https://via.placeholder.com/600x400" alt="강성티타늄 위치 지도" style="width: 100%; height: 100%; object-fit: cover; border-radius: 10px;">
+            </div>
+            
+            <div class="directions" style="margin-top: 20px;">
+              <h4 style="font-size: 18px; color: #333; margin-bottom: 15px;">찾아오시는 방법</h4>
+              <div class="direction-methods" style="display: flex; gap: 20px;">
+                <div class="direction-method" style="flex: 1; background-color: #f8f9fa; padding: 15px; border-radius: 8px;">
+                  <i class="fas fa-subway" style="color: #003366; font-size: 24px; margin-bottom: 10px;"></i>
+                  <h5 style="font-size: 16px; color: #333; margin-bottom: 5px;">대중교통</h5>
+                  <p style="color: #666; font-size: 14px;">지하철 4호선 오이도역 1번 출구에서 도보 10분</p>
+                </div>
+                <div class="direction-method" style="flex: 1; background-color: #f8f9fa; padding: 15px; border-radius: 8px;">
+                  <i class="fas fa-car" style="color: #003366; font-size: 24px; margin-bottom: 10px;"></i>
+                  <h5 style="font-size: 16px; color: #333; margin-bottom: 5px;">자가용</h5>
+                  <p style="color: #666; font-size: 14px;">서해안고속도로 시흥IC에서 10분 거리</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- 연락처 정보 영역 -->
+          <div class="contact-info-container" style="flex: 1; min-width: 300px; display: flex; flex-direction: column; justify-content: flex-start;">
+            <div class="contact-info-card" style="background-color: white; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); padding: 30px; height: 100%;">
+              <div class="contact-info-item" style="margin-bottom: 25px;">
+                <div class="contact-icon-title" style="display: flex; align-items: center; margin-bottom: 15px;">
+                  <i class="fas fa-map-marker-alt" style="color: #003366; font-size: 24px; margin-right: 15px;"></i>
+                  <h4 style="font-size: 18px; color: #333; margin: 0;">주소</h4>
+                </div>
+                <p style="color: #555; margin: 0 0 5px 39px; line-height: 1.6;">경기도 시흥시 오이도로 21</p>
+                <p style="color: #555; margin: 0 0 5px 39px; line-height: 1.6;">정왕동 스틸랜드 14동 1406호</p>
+                <p style="color: #555; margin: 0 0 5px 39px; line-height: 1.6;">주식회사 강성티타늄</p>
+              </div>
+              
+              <div class="contact-info-item" style="margin-bottom: 25px;">
+                <div class="contact-icon-title" style="display: flex; align-items: center; margin-bottom: 15px;">
+                  <i class="fas fa-phone-alt" style="color: #003366; font-size: 24px; margin-right: 15px;"></i>
+                  <h4 style="font-size: 18px; color: #333; margin: 0;">연락처</h4>
+                </div>
+                <p style="color: #555; margin: 0 0 5px 39px; line-height: 1.6;">Tel: 031-8041-4119</p>
+                <p style="color: #555; margin: 0 0 5px 39px; line-height: 1.6;">Fax: 031-8041-4117</p>
+              </div>
+              
+              <div class="contact-info-item" style="margin-bottom: 25px;">
+                <div class="contact-icon-title" style="display: flex; align-items: center; margin-bottom: 15px;">
+                  <i class="fas fa-envelope" style="color: #003366; font-size: 24px; margin-right: 15px;"></i>
+                  <h4 style="font-size: 18px; color: #333; margin: 0;">이메일</h4>
+                </div>
+                <p style="color: #555; margin: 0 0 5px 39px; line-height: 1.6;">일반 문의: info@kangsung-titanium.com</p>
+                <p style="color: #555; margin: 0 0 5px 39px; line-height: 1.6;">기술 문의: tech@kangsung-titanium.com</p>
+              </div>
+              
+              <div class="contact-info-item">
+                <div class="contact-icon-title" style="display: flex; align-items: center; margin-bottom: 15px;">
+                  <i class="fas fa-clock" style="color: #003366; font-size: 24px; margin-right: 15px;"></i>
+                  <h4 style="font-size: 18px; color: #333; margin: 0;">영업시간</h4>
+                </div>
+                <p style="color: #555; margin: 0 0 5px 39px; line-height: 1.6;">평일: 오전 9시 - 오후 6시</p>
+                <p style="color: #555; margin: 0 0 5px 39px; line-height: 1.6;">토/일/공휴일: 휴무</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 문의 양식 섹션 -->
+    <section class="section inquiry-form-section" style="padding: 70px 0; background-color: #f8f9fa;">
+      <div class="container">
+        <div class="section-heading">
+          <h3>문의 양식</h3>
+          <div class="heading-line"></div>
+        </div>
+        
+        <p class="section-intro" style="text-align: center; max-width: 800px; margin: 0 auto 40px; color: #555; line-height: 1.6;">
+          강성티타늄은 고객 여러분의 문의를 항상 환영합니다. <br>티타늄 제품, 가공 서비스, 견적 요청 등 어떤 내용이든 편하게 문의해 주시기 바랍니다. <br>최대한 빠르게 답변 드리겠습니다.
+        </p>
+        
+        <div class="contact-form-container" style="max-width: 800px; margin: 0 auto; background-color: white; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); padding: 40px;">
+          <form class="contact-form" action="mailto:info@kstitanium.com" method="POST" enctype="text/plain" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px;">
+            <div class="form-group" style="display: flex; flex-direction: column;">
+              <label for="name" style="font-size: 14px; color: #333; margin-bottom: 8px; font-weight: 500;">이름</label>
+              <input type="text" id="name" name="name" required style="padding: 12px; border: 1px solid #ddd; border-radius: 5px; font-size: 14px;">
+            </div>
+            
+            <div class="form-group" style="display: flex; flex-direction: column;">
+              <label for="company" style="font-size: 14px; color: #333; margin-bottom: 8px; font-weight: 500;">회사명 *</label>
+              <input type="text" id="company" name="company" style="padding: 12px; border: 1px solid #ddd; border-radius: 5px; font-size: 14px;">
+            </div>
+            
+            <div class="form-group" style="display: flex; flex-direction: column;">
+              <label for="email" style="font-size: 14px; color: #333; margin-bottom: 8px; font-weight: 500;">이메일 *</label>
+              <input type="email" id="email" name="email" required style="padding: 12px; border: 1px solid #ddd; border-radius: 5px; font-size: 14px;">
+            </div>
+            
+            <div class="form-group" style="display: flex; flex-direction: column;">
+              <label for="phone" style="font-size: 14px; color: #333; margin-bottom: 8px; font-weight: 500;">연락처 *</label>
+              <input type="tel" id="phone" name="phone" required style="padding: 12px; border: 1px solid #ddd; border-radius: 5px; font-size: 14px;">
+            </div>
+            
+            <div class="form-group" style="display: flex; flex-direction: column; grid-column: span 2;">
+              <label for="inquiry-type" style="font-size: 14px; color: #333; margin-bottom: 8px; font-weight: 500;">문의 유형 *</label>
+              <select id="inquiry-type" name="inquiry-type" required style="padding: 12px; border: 1px solid #ddd; border-radius: 5px; font-size: 14px; background-color: white;">
+                <option value="">선택해주세요</option>
+                <option value="product">제품 문의</option>
+                <option value="processing">가공 서비스 문의</option>
+                <option value="quote">견적 요청</option>
+                <option value="partnership">협력 제안</option>
+                <option value="other">기타 문의</option>
+              </select>
+            </div>
+            
+            <div class="form-group" style="display: flex; flex-direction: column; grid-column: span 2;">
+              <label for="message" style="font-size: 14px; color: #333; margin-bottom: 8px; font-weight: 500;">문의 내용 *</label>
+              <textarea id="message" name="message" rows="6" required style="padding: 12px; border: 1px solid #ddd; border-radius: 5px; font-size: 14px; resize: vertical;"></textarea>
+            </div>
+            
+            <div class="form-group" style="display: flex; align-items: flex-start; grid-column: span 2;">
+              <label class="checkbox-label" style="display: flex; align-items: flex-start; cursor: pointer;">
+                <input type="checkbox" name="privacy" required style="margin-top: 3px; margin-right: 5px;">
+                <span style="font-size: 14px; color: #555;">개인정보 수집 및 이용에 동의합니다. (필수) - 수집된 개인정보는 문의 답변 목적으로만 사용되며, 목적 달성 후 즉시 파기됩니다.</span>
+              </label>
+            </div>
+            
+            <div class="form-actions" style="grid-column: span 2; display: flex; justify-content: center; margin-top: 10px;">
+              <button type="submit" class="btn btn-primary" style="background-color: #003366; color: white; border: none; padding: 12px 40px; border-radius: 30px; font-size: 16px; font-weight: 500; cursor: pointer; transition: all 0.3s ease;">문의하기</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- 자주 묻는 질문 섹션 -->
+    <section class="section faq-section" style="padding: 70px 0;">
+      <div class="container">
+        <div class="section-heading text-center">
+          <h3>자주 묻는 질문</h3>
+          <div class="heading-line" style="margin: 15px auto;"></div>
+        </div>
+        <p class="text-center" style="color: #555; max-width: 700px; margin: 0 auto 40px; font-size: 16px;">고객님들이 자주 문의하시는 내용을 모았습니다. <br>원하는 답변이 없으시면 문의 양식을 통해 질문해 주세요.</p>
+        
+        <div class="faq-list" style="max-width: 800px; margin: 0 auto;">
+          <div class="faq-item" style="margin-bottom: 15px; border: 1px solid #e6e6e6; border-radius: 8px; overflow: hidden;">
+            <div class="faq-question" style="padding: 20px; background-color: #f8f9fa; display: flex; justify-content: space-between; align-items: center; cursor: pointer;">
+              <h4 style="margin: 0; font-size: 16px; color: #333;">최소 주문 수량이 있나요?</h4>
+              <span class="faq-toggle" style="font-size: 20px; font-weight: bold; color: #003366;">+</span>
+            </div>
+            <div class="faq-answer" style="padding: 0 20px; max-height: 0; overflow: hidden; transition: all 0.3s ease;">
+              <p style="padding: 20px 0; color: #555; margin: 0; line-height: 1.6;">제품에 따라 최소 주문 수량이 다릅니다. 티타늄 봉재 및 판재의 경우 일반적으로 10kg부터, 파이프는 1개부터 주문 가능합니다. 자세한 내용은 영업부로 문의해 주시기 바랍니다.</p>
+            </div>
+          </div>
+          
+          <div class="faq-item" style="margin-bottom: 15px; border: 1px solid #e6e6e6; border-radius: 8px; overflow: hidden;">
+            <div class="faq-question" style="padding: 20px; background-color: #f8f9fa; display: flex; justify-content: space-between; align-items: center; cursor: pointer;">
+              <h4 style="margin: 0; font-size: 16px; color: #333;">견적은 어떻게 요청하나요?</h4>
+              <span class="faq-toggle" style="font-size: 20px; font-weight: bold; color: #003366;">+</span>
+            </div>
+            <div class="faq-answer" style="padding: 0 20px; max-height: 0; overflow: hidden; transition: all 0.3s ease;">
+              <p style="padding: 20px 0; color: #555; margin: 0; line-height: 1.6;">위 문의 양식을 통해 필요한 제품 정보(종류, 규격, 수량 등)를 자세히 기재하여 보내주시면 영업일 기준 1-2일 내에 견적을 보내드립니다. 도면이나 상세 사양이 있으시면 함께 첨부해 주시면 더욱 정확한 견적이 가능합니다.</p>
+            </div>
+          </div>
+          
+          <div class="faq-item" style="margin-bottom: 15px; border: 1px solid #e6e6e6; border-radius: 8px; overflow: hidden;">
+            <div class="faq-question" style="padding: 20px; background-color: #f8f9fa; display: flex; justify-content: space-between; align-items: center; cursor: pointer;">
+              <h4 style="margin: 0; font-size: 16px; color: #333;">납기 기간은 얼마나 걸리나요?</h4>
+              <span class="faq-toggle" style="font-size: 20px; font-weight: bold; color: #003366;">+</span>
+            </div>
+            <div class="faq-answer" style="padding: 0 20px; max-height: 0; overflow: hidden; transition: all 0.3s ease;">
+              <p style="padding: 20px 0; color: #555; margin: 0; line-height: 1.6;">제품의 종류, 수량, 가공 방법에 따라 납기 기간이 다릅니다. 일반 재고 제품의 경우 1-2주, 특수 가공이 필요한 제품은 2-4주가 소요됩니다. 긴급 제작이 필요하신 경우, 별도로 문의해 주시면 최대한 일정을 단축해 드립니다.</p>
+            </div>
+          </div>
+          
+          <div class="faq-item" style="margin-bottom: 15px; border: 1px solid #e6e6e6; border-radius: 8px; overflow: hidden;">
+            <div class="faq-question" style="padding: 20px; background-color: #f8f9fa; display: flex; justify-content: space-between; align-items: center; cursor: pointer;">
+              <h4 style="margin: 0; font-size: 16px; color: #333;">품질 인증서를 제공하나요?</h4>
+              <span class="faq-toggle" style="font-size: 20px; font-weight: bold; color: #003366;">+</span>
+            </div>
+            <div class="faq-answer" style="padding: 0 20px; max-height: 0; overflow: hidden; transition: all 0.3s ease;">
+              <p style="padding: 20px 0; color: #555; margin: 0; line-height: 1.6;">네, 모든 제품에 대해 재질 성적서(Mill Test Certificate)를 제공해 드립니다. 또한 요청 시 ASTM, ASME, AMS 등 국제 표준에 따른 테스트 보고서도 제공 가능합니다.</p>
+            </div>
+          </div>
+          
+          <div class="faq-item" style="margin-bottom: 15px; border: 1px solid #e6e6e6; border-radius: 8px; overflow: hidden;">
+            <div class="faq-question" style="padding: 20px; background-color: #f8f9fa; display: flex; justify-content: space-between; align-items: center; cursor: pointer;">
+              <h4 style="margin: 0; font-size: 16px; color: #333;">맞춤형 티타늄 제품 제작이 가능한가요?</h4>
+              <span class="faq-toggle" style="font-size: 20px; font-weight: bold; color: #003366;">+</span>
+            </div>
+            <div class="faq-answer" style="padding: 0 20px; max-height: 0; overflow: hidden; transition: all 0.3s ease;">
+              <p style="padding: 20px 0; color: #555; margin: 0; line-height: 1.6;">네, 강성티타늄은 고객의 요구사항에 맞는 맞춤형 티타늄 제품 제작이 가능합니다. 도면이나 샘플을 제공해 주시면 설계부터 제작까지 원스톱 솔루션을 제공해 드립니다. 복잡한 형상의 부품이나 특수 용도의 제품도 문의해 주세요.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-content">
+      <div class="address-info">
+        <p>경기도 시흥시 오이도로 21 (정왕동, 스틸랜드 14동 1406호) 주식회사 강성티타늄</p>
+        <p>사업자등록번호 : 140-81-45676 | 대표자 : 양준일</p>
+        <p>Tel. 031-8041-4119 | Fax. 031-8041-4117</p>
+        <p class="copyright">COPYRIGHT © 2007-2018 <strong>KANGSUNG TITANIUM.</strong> ALL RIGHTS RESERVED.</p>
+        <p>이메일무단수집거부</p>
+      </div>
+      <div class="footer-nav">
+        <a href="index.html">홈</a>
+        <a href="about.html">회사소개</a>
+        <a href="services.html">사업영역</a>
+        <a href="titanium-features.html">티타늄특징</a>
+        <a href="products.html">연구개발</a>
+        <a href="contact.html">문의하기</a>
+      </div>
+    </div>
+  </footer>
+  
+  <!-- FAQ 아코디언 스크립트 -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      const faqQuestions = document.querySelectorAll('.faq-question');
+      faqQuestions.forEach(function(question) {
+        question.addEventListener('click', function() {
+          const answer = this.nextElementSibling;
+          const toggle = this.querySelector('.faq-toggle');
+          // maxHeight 값이 0px이 아니면(즉, 열려 있으면) 닫기
+          if (answer.style.maxHeight && answer.style.maxHeight !== '0px') {
+            answer.style.maxHeight = '0px';
+            toggle.textContent = '+';
+          } else {
+            answer.style.maxHeight = answer.scrollHeight + 'px';
+            toggle.textContent = '-';
+          }
+        });
+      });
+    });
+  </script>
+  
+  <!-- 카카오맵 API 스크립트 -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      // 카카오맵 API가 로드된 경우에만 실행
+      if (typeof kakao !== 'undefined' && kakao.maps) {
+        const container = document.getElementById('map');
+        const options = {
+          center: new kakao.maps.LatLng(37.346487, 126.726866), // 경기도 시흥시 오이도로 21 좌표 (예시 좌표, 실제 좌표로 대체 필요)
+          level: 3 // 지도 확대 레벨
+        };
+
+        const map = new kakao.maps.Map(container, options);
+        
+        // 마커 생성
+        const markerPosition = new kakao.maps.LatLng(37.346487, 126.726866);
+        const marker = new kakao.maps.Marker({
+          position: markerPosition
+        });
+        
+        // 마커를 지도에 표시
+        marker.setMap(map);
+        
+        // 인포윈도우 생성
+        const infowindow = new kakao.maps.InfoWindow({
+          content: '<div style="padding:5px; font-size:12px;">강성티타늄</div>'
+        });
+        
+        // 마커 클릭 시 인포윈도우 표시
+        kakao.maps.event.addListener(marker, 'click', function() {
+          infowindow.open(map, marker);
+        });
+        
+        // 초기에 인포윈도우 표시
+        infowindow.open(map, marker);
+      }
+    });
+  </script>
+</body>
+</html>
